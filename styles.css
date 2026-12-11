@@ -1,0 +1,43 @@
+body {
+    background-color: #e6e6fa;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #800080;
+}
+
+p {
+    color: #483d8b;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #800080;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    background-color: #9370db;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #663399;
+}
+
+#result {
+    color: #8b008b;
+    margin-top: 20px;
+}
+
+#MagicMessage {
+    color: #00008b;
+    font-style: italic;
+}
